@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Dashboard</title>
+    <style>
+      body {
+        font-family: Arial;
+        background: #f4f4f4;
+        text-align: center;
+        padding: 50px;
+      }
+
+      .card {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        display: inline-block;
+      }
+
+      a {
+        display: block;
+        margin-top: 20px;
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Welcome <%= user.username %> 👋</h1>
+      <p>Email: <%= user.email %></p>
+
+      <a href="/logout">Logout</a>
+    </div>
+  </body>
+</html>
